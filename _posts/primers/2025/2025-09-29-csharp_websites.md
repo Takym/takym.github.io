@@ -20,7 +20,7 @@ Copyright (C) 2025 Takym.
 			* [C# 言語リファレンス](https://learn.microsoft.com/ja-jp/dotnet/csharp/language-reference/)
 			* [C# 仕様書](https://learn.microsoft.com/ja-jp/dotnet/csharp/specification/)
 * [++C++; // 未確認飛行 C](https://ufcpp.net/)
-	* [C# によるプログラミング入門 | ++C++; // 未確認飛行 C](https://ufcpp.net/study/csharp/)
+	* [C# によるプログラミング入門 &#x7C; ++C++; // 未確認飛行 C](https://ufcpp.net/study/csharp/)
 * [DOBON.NET](https://dobon.net/)
 	* [.NET Tips - DOBON.NET](https://dobon.net/vb/dotnet/index.html)
 * [とほほのC#入門 - とほほのWWW入門](https://www.tohoho-web.com/ex/c-sharp.html)
