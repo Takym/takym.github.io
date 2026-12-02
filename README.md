@@ -88,7 +88,6 @@ Copyright (C) 2019-2026 Takym.
 * [FastChatProtocolInterface](https://github.com/Takym/FastChatProtocolInterface)
 	* 「高速会話プロトコル・インターフェース」の参考実装。
 	* 開発休止中。
-* ~~その他の情報は[こちらのページ](./repos.md)にまとめています。~~
 
 ## このサイトの規約について <a id="ja_terms"></a>
 * 利用規約は[こちらのページ](./LICENSE.md)をご覧ください。
@@ -168,7 +167,6 @@ Copyright (C) 2019-2026 Takym.
 * [FastChatProtocolInterface](https://github.com/Takym/FastChatProtocolInterface)
 	* Reference Implementation for "FACHPI: Fast Chat Protocol/Interface"
 	* Currently, I am not developing.
-* ~~For more misc repositories, please see [this page](./repos.md).~~
 
 ## Terms for this website <a id="en_terms"></a>
 * Please refer to [this page](./LICENSE.md). (Japanese)
