@@ -49,7 +49,6 @@ Copyright (C) 2019-2026 Takym.
 	* Twitter: [@takym0818](https://twitter.com/takym0818)
 	* Lancers: [takym](https://www.lancers.jp/profile/takym)
 	* Discord: [Takym Server](https://discord.gg/cTQWqTZBAS)
-	* Wikipedia: [利用者:Takym](https://ja.wikipedia.org/wiki/利用者:Takym)
 	* osdev-jp
 		* <https://osdev.jp/wiki/Takym>
 		* <https://github.com/osdev-jp/osdev-jp.github.io/wiki/Takym>
@@ -130,7 +129,6 @@ Copyright (C) 2019-2026 Takym.
 	* Twitter: [@takym0818](https://twitter.com/takym0818)
 	* Lancers: [takym](https://www.lancers.jp/profile/takym)
 	* Discord: [Takym Server](https://discord.gg/cTQWqTZBAS)
-	* Wikipedia: [User:Takym](https://ja.wikipedia.org/wiki/User:Takym)
 	* osdev-jp
 		* <https://osdev.jp/wiki/Takym>
 		* <https://github.com/osdev-jp/osdev-jp.github.io/wiki/Takym>
